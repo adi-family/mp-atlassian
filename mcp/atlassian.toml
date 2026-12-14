@@ -1,0 +1,6 @@
+name = "Atlassian"
+description = "Atlassian's official remote MCP server (v2) — search, summarize, create, and update across Jira, Jira Service Management, Confluence, Bitbucket, Loom, Projects, and Goals."
+
+[transport]
+kind = "http"
+url = "https://mcp.atlassian.com/v2/mcp"
