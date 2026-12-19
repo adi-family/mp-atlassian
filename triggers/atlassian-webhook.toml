@@ -1,0 +1,11 @@
+kind = "webhook"
+runtime = "ts"
+description = "Receives Atlassian (Jira, Confluence, Bitbucket) webhook deliveries, verifies X-Hub-Signature (HMAC-SHA256), emits atlassian.<product>.<event> ADI events, and optionally launches an agent."
+enabled = false
+code_file = "atlassian-webhook.ts"
+
+[extra]
+webhook_secret_env = "ATLASSIAN_WEBHOOK_SECRET"
+agent = ""
+events = "jira.issue_created,jira.comment_created,bitbucket.pullrequest.created"
+emit_events = "true"
